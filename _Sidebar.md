@@ -1,4 +1,4 @@
-## Realtime Interactions
+## StraaS Messaging Web
 * [Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service)
     - [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
     - [Iframe sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
