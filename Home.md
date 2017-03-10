@@ -20,4 +20,4 @@
 
 ### API Document
 
-* [MessageManager sdk](https://straas.github.io/StraaS-web-messaging/)
+* [MessageManager sdk api](https://straas.github.io/StraaS-web-messaging/)
