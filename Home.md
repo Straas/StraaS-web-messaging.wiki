@@ -2,7 +2,6 @@
 
 This wiki is your guide to use StraaS Messaging Web SDK.
 
-## Realtime Interactions
 * [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
 * Client-Side
 	- [Iframe sdk ( UI-included )](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
