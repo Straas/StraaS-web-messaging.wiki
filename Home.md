@@ -1,6 +1,6 @@
 <img src="https://event.livehouse.in/straas.io/admintool/images/logo.svg" width="300">
 
-### This wiki is your guide to use StraaS Messaging Web SDK.
+## This wiki is your guide to use StraaS Messaging Web SDK.
 
 ### [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
 
