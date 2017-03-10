@@ -12,7 +12,7 @@
 
 * [Role and Privilege of Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#roles-of-messaging-service)
 
-* [MessageManager sdk (non-UI SDK)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#messagemanager-sdk-browser-client-side)
+* [MessageManager sdk (non-UI )](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#messagemanager-sdk-browser-client-side)
 
 ### Server-Side SDK
 
