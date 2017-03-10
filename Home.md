@@ -2,9 +2,9 @@
 
 ### This wiki is your guide to use StraaS Messaging Web SDK.
 
-## [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
+### [Before initiate Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#before-initiate-a-iframe-messaging-sdk)
 
-## Client-Side
+### Client-Side
 
 * [Iframe sdk ( UI-included )](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk)
 
@@ -14,6 +14,6 @@
 
 * [MessageManager sdk (non-UI SDK)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#messagemanager-sdk-browser-client-side)
 
-## Server-Side
+### Server-Side
 
 * [MessageManager sdk (npm-lib)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#messagemanager-sdk-nodejs-server-side)
