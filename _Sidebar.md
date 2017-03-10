@@ -8,4 +8,4 @@
     - [MessageManager sdk (node.js-server-side)](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#messagemanager-sdk-nodejs-server-side)
 
 ## API Document
-* [StraaS MessageManager API Document](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
+* [MessageManager API Document](https://straas.github.io/StraaS-web-messaging/)
