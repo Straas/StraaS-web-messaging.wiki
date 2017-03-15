@@ -1,7 +1,7 @@
 To start using StraaS Messaging Service, you need to assure you have registered an account in [cms.straas.io](https://cms.straas.io), and register your member data to **StraaS** by this [tutorial.](https://github.com/StraaS/StraaS-web-document/wiki/Register-a-member-avatar-in-StraaS#create-a-new-member)
 
 ## Two kinds of Messaging SDKs
-There are 2 kinds of Messaging SDK, first is [Iframe sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#iframe-sdk) and second is [MessageManager sdk](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service#messagemanager-sdk). Iframe SDK provides an UI template for you to quickly integrate StraaS Messaging Service into your webpage, and the MessageManager sdk provides you the largest flexibility to utilize our messageing service to make your own customize UI.
+There are 2 kinds of Messaging SDK, first is [Iframe sdk](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#iframe-sdk) and second is [MessageManager sdk](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#messagemanager-sdk-browser-client-side). Iframe SDK provides an UI template for you to quickly integrate StraaS Messaging Service into your webpage, and the MessageManager sdk provides you the largest flexibility to utilize our messageing service to make your own customize UI.
 
 ### Before initiate a iframe messaging sdk 
 Before initiate a messaging iframe sdk you need to provides both `roomId` and the `memberToken`. Please refer to this [link](https://github.com/StraaS/StraaS-web-document/wiki/Authentication#get-a-member-token) for the detail of how to get a member token.
