@@ -400,7 +400,7 @@ import createMessageManager from 'straas-message-sdk'
 var createMessageManager = require('straas-message-sdk').default
 ```
 
-### Cold down
+### Cold down time
 After a message is sent, it has 1 second cold down time for next message to send.
 So for `iframe sdk`, if user sends a message from UI, then soon send another message in 1 second, it throws 403 error code.
 
