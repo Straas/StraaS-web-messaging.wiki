@@ -27,3 +27,4 @@
 * [StraaS-android-sdk-sample](https://github.com/StraaS/StraaS-android-sdk-sample/wiki)
 * [StraaS-iOS-sdk](https://github.com/StraaS/StraaS-iOS-sdk)
 * [StraaS-web-messaging](https://github.com/StraaS/StraaS-web-messaging)
+* [StraaS-web-document](https://github.com/StraaS/StraaS-web-document/wiki)
