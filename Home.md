@@ -22,7 +22,7 @@
 
 * [MessageManager sdk](https://straas.github.io/StraaS-web-messaging/)
 
-If you need the sdks of other platforms: 
+### If you need the sdks of other platforms: 
 
 * [StraaS-web-document](https://github.com/StraaS/StraaS-web-document/wiki)
 * [StraaS-iOS-sdk](https://github.com/StraaS/StraaS-iOS-sdk)
