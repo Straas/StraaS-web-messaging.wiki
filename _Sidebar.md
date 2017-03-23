@@ -5,8 +5,9 @@
   - [Role and Privilege of Messaging](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#roles-of-messaging-service)
   - [MessageManager sdk (non-UI)](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#messagemanager-sdk-browser-client-side)
   - [MessageManager sdk (npm-lib)](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-
-* Server-Side SDK
-Messaging#messagemanager-sdk-nodejs-server-side)
+
+## Server-Side SDK
+  - Messaging#messagemanager-sdk-nodejs-server-side)
   - [Cold down time](https://github.com/StraaS/StraaS-web-messaging/wiki#cold-down-time)
 
 ## API Document
