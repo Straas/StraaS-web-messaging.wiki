@@ -16,7 +16,7 @@
 
 ### Server-Side SDK
 
-* [MessageManager sdk ( non-UI )](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#messagemanager-sdk-browser-client-side)
+* [MessageManager sdk ( npm-lib )](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#messagemanager-sdk-browser-client-side)
 
 ### API Document
 
