@@ -34,6 +34,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
         chatroom = new StraaSChatroom.Chatroom('chatroom', {
           accountId: <account_id provided from StraaS>,
           showOnlineUserThreshold: <threshold to determine if show online user number>,
+          showMessageSource: <bool, to determine if show message source>,
           chatroomName: <chatroomName provided by StraaS>,
           memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
           isPersonalChat: <true or false>,
