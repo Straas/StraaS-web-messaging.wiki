@@ -10,3 +10,7 @@
   - [MessageManager sdk ( npm-lib )](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#messagemanager-sdk-nodejs-server-side)
 * API Document
   - [MessageManager API Document](https://straas.github.io/StraaS-web-messaging/)
+* Other platforms
+  - [StraaS-android-sdk-sample](https://github.com/StraaS/StraaS-android-sdk-sample/wiki)
+  - [StraaS-iOS-sdk](https://github.com/StraaS/StraaS-iOS-sdk)
+  - [StraaS-web-messaging](https://github.com/StraaS/StraaS-web-messaging)
