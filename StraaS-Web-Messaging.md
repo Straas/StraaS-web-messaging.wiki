@@ -60,7 +60,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
 ```
 
 #### Connection flag
-There are two flags about connection.
+There are one flags about connection.
 
 `isPersonalChat`: Whether the target chatroom is a personal chatroom.
 
