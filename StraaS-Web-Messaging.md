@@ -411,4 +411,4 @@ So for `iframe sdk`, if user sends a message from UI, then soon send another mes
 For `MessageManager SDK` is in the same case for API `sendMessage`
 
 ### MessageManager SDK APIs
-For more details, please refer to [API documents](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
+For more details, please refer to [API documents](https://straas.github.io/StraaS-web-messaging/)
