@@ -422,6 +422,15 @@ You can send rawData by calling `sendRawData`. RawData should be a valid JSON ob
 ```
 messageManager.sendRawData(chatroomName, RawData)
 ```
+You can register events to listen added events when connect to chatroom.
+```
+messageManager.connect(<chatroomName provided by StraaS>, {
+    events: {
+        aggregated_data_add: (msg) => {},
+        raw_data_add: (msg) => {},
+    }
+```
+
 
 ### MessageManager SDK APIs
 For more details, please refer to [API documents](https://straas.github.io/StraaS-web-messaging/)
