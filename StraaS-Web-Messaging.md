@@ -292,42 +292,6 @@ a:hover,
 }*/
 ```
 
-### Roles of Messaging Service
-To provide different management privileges for different users, we offer `role` to define the preset of privilege. 
-
-Following tables provide an overview of the `role-privilege` mappings.
-
-##### User Operations
-|   |promote NORMAL(member) to be MODERATOR|demote MODERATOR to be NORMAL(member)"| block NORMAL| revive blocked user|
-|---|---|---|---|---|
-|LOCAL_MANAGER|O|O|O|O|
-|MASTER|O|O|O|O|
-|MODERATOR|X|X|O|O|
-|NORMAL(member)|X|X|X|X|
-|NORMAL(guest)|X|X|X|X|
-|BLOCKED|X|X|X|X|
-Note that, only NORMAL user could be blocked/un-blocked
-
-##### Message Operations
-|   |chat in chatWriteMode:ALL|chat in chatWriteMode:LOGIN|chat in chatWriteMode: ANCHOR|remove message|flush all messages|skip interval|
-|---|---|---|---|---|---|---|
-|LOCAL_MANAGER|O|O|O|O|O|O|
-|MASTER|O|O|O|O|O|O|
-|MODERATOR|O|O|O|O|O|O|
-|NORMAL(member)|O|O|X|X|X|X|
-|NORMAL(guest)|O|X|X|X|X|X|
-|BLOCKED|X|X|X|X|X|X|
-#### Chat Operations
-|   |change chatWriteMode|
-|---|---|
-|LOCAL_MANAGER|O|
-|MASTER|O|
-|MODERATOR|O|
-|NORMAL(member)|X|
-|NORMAL(guest)|X|
-|BLOCKED|X|
-
-
 ### MessageManager SDK (Browser client side)
 StraaS MessageManager sdk provides an non-UI sdk to help you get chat room information.
 
