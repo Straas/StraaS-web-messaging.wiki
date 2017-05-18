@@ -418,7 +418,7 @@ You can send aggregated data with key by calling `sendAggregatedDataTypeMessage`
 ```
 messageManager.sendAggregatedDataTypeMessage(chatroomName, 'key name')
 ```
-You can send rawData by calling `sendRawData`. RawData should be should be a valid JSON object only
+You can send rawData by calling `sendRawData`. RawData should be a valid JSON object only
 ```
 messageManager.sendRawData(chatroomName, RawData)
 ```
