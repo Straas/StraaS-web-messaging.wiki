@@ -414,5 +414,10 @@ For `MessageManager SDK` is in the same case for API `sendMessage`
 Data channels are designed to send custom data, and to keep them separated from chat messages.
 There are two methods to send custom data:
 
+```
+You can send aggregated data with key by calling 
+messageManager.sendAggregatedDataTypeMessage(chatroomName, inputAggregateData.val())
+```
+
 ### MessageManager SDK APIs
 For more details, please refer to [API documents](https://straas.github.io/StraaS-web-messaging/)
