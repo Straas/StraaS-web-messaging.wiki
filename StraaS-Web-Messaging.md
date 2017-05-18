@@ -410,5 +410,9 @@ So for `iframe sdk`, if user sends a message from UI, then soon send another mes
 
 For `MessageManager SDK` is in the same case for API `sendMessage`
 
+### Data channel
+Data channels are designed to send custom data, and to keep them separated from chat messages.
+There are two methods to send custom data:
+
 ### MessageManager SDK APIs
 For more details, please refer to [API documents](https://straas.github.io/StraaS-web-messaging/)
