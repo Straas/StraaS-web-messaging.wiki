@@ -429,6 +429,7 @@ messageManager.connect(<chatroomName provided by StraaS>, {
         aggregated_data_add: (msg) => {},
         raw_data_add: (msg) => {},
     }
+}
 ```
 
 
