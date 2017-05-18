@@ -414,7 +414,7 @@ For `MessageManager SDK` is in the same case for API `sendMessage`
 Data channels are designed to send custom data, and to keep them separated from chat messages.
 There are two methods to send custom data:
 
-You can send aggregated data with key by calling `sendAggregatedDataTypeMessage`. This method would aggregate your key into `{"key":"your key","n": "count of your key"}`
+You can send aggregated data with key by calling `sendAggregatedDataTypeMessage`. This method would aggregate your key into `{"key": "key name", "n": "count of your key name"}`
 ```
 messageManager.sendAggregatedDataTypeMessage(chatroomName, 'key name')
 ```
