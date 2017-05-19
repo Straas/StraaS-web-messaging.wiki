@@ -371,7 +371,7 @@ var createMessageManager = require('straas-message-sdk').default
 ### Call init first
 Before using MessageManager SDK, call `messageManager.init()` is required.
 
-* Before using APIs( Except: `getArchivedMessages` and `getArchivedMessagesMeta`), you should connect to a chatroom by call `messageManager.connect(<chatroomName provided by StraaS>`
+* Before using APIs except `getArchivedMessages` and `getArchivedMessagesMeta`, you should connect to a chatroom by call `messageManager.connect(<chatroomName provided by StraaS>`
 
 ### Cold down time
 After a message is sent, it has 1 second cold down time for next message to send.
