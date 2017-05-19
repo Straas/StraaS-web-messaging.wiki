@@ -368,6 +368,11 @@ import createMessageManager from 'straas-message-sdk'
 var createMessageManager = require('straas-message-sdk').default
 ```
 
+### Call init first
+Before using SDK, call `messageManager.init()` is required.
+
+* Before using APIs(except: `getArchivedMessages` and `getArchivedMessagesMeta`), you should connect to a chatroom by call `messageManager.connect(<chatroomName provided by StraaS>`
+
 ### Cold down time
 After a message is sent, it has 1 second cold down time for next message to send.
 So for `iframe sdk`, if user sends a message from UI, then soon send another message in 1 second, it throws 403 error code.
