@@ -23,7 +23,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
       // 2. This code loads the iframe chatroom API code asynchronously.
       var tag = document.createElement('script');
 
-      tag.src = "https://mgk.straas.net/sdk/1.4.3/iframe-sdk.js";
+      tag.src = "https://mgk.straas.net/sdk/1.4.6/iframe-sdk.js";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
@@ -305,7 +305,7 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
       // 1. This code loads the MessageManager SDK code asynchronously.
       var tag = document.createElement('script');
 
-      tag.src = "https://mgk.straas.net/sdk/1.4.3/message-sdk.js";
+      tag.src = "https://mgk.straas.net/sdk/1.4.6/message-sdk.js";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
       
@@ -371,7 +371,7 @@ var createMessageManager = require('straas-message-sdk').default
 ### Call init first
 Call `messageManager.init()` is required to generate instance before using MessageManager SDK
 
-* Before using APIs except `getArchivedMessages`, you should connect to a chatroom by call `messageManager.connect(<chatroomName provided by StraaS>`
+* Before using APIs except `getArchivedMessages` and `getArchivedMessagesMeta`, you should connect to a chatroom by call `messageManager.connect(<chatroomName provided by StraaS>`
 
 ### Cold down time
 After a message is sent, it has 1 second cold down time for next message to send.
