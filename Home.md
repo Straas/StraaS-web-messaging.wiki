@@ -10,7 +10,7 @@
 
 * [How to Customize Your Chatroom](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#how-to-customize-your-chatroom-in-iframe-sdk)
 
-* [Role and Privilege of Messaging](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#roles-of-messaging-service)
+* [Role and Privilege of Messaging](https://github.com/StraaS/StraaS-web-document/wiki/Messaging-Service-Concept#roles-of-messaging-service)
 
 * [MessageManager sdk ( non-UI )](https://github.com/StraaS/StraaS-web-messaging/wiki/StraaS-Web-Messaging#messagemanager-sdk-browser-client-side)
 
