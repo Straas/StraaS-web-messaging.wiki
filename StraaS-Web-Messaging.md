@@ -59,11 +59,6 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
 </html>
 ```
 
-#### Connection flag
-There are one flags about connection.
-
-`isPersonalChat`: Whether the target chatroom is a personal chatroom.
-
 #### Events
 The API fires events to notify your application of changes to the chatroom. As noted in the previous section, you can subscribe to specific event when you creating the iframe sdk.
 
