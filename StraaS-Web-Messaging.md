@@ -373,18 +373,12 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
                 raw_data_add: (msg) => {},
                 ...
               },
-              isPersonalChat: <true or false>,
           })
         }
     </script>
   </body>
 </html>
 ```
-
-#### Connection flag
-There are two flags about connection.
-
-`isPersonalChat`: Whether the target chatroom is a personal chatroom.
 
 #### MessageManager SDK APIs
 For more details, please refer to [API documents](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
