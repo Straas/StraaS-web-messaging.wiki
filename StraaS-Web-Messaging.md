@@ -38,8 +38,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
           chatroomName: <chatroomName provided by StraaS>,
           memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
           straasSupport: <bool, to decide whether enable straas log support>,
-          isPersonalChat: <true or false>,
-          language: <i18n support, now support 'en' or 'zh'>
+          language: <i18n support, now support 'en' or 'zh'>,
           height: '390',
           width: '640',
           events: {
