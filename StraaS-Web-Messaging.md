@@ -381,7 +381,7 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
 ```
 
 #### MessageManager SDK APIs
-For more details, please refer to [API documents](https://straas.github.io/StraaS-web-document/messaging/MessageManager.html)
+For more details, please refer to [API documents](https://straas.github.io/StraaS-web-messaging/)
 
 ### MessageManager SDK (Node.js server side)
 StraaS MessageManager sdk provides node.js server side npm lib.
