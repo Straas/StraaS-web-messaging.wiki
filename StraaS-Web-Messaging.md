@@ -46,7 +46,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
           },          
           styleURL: <URL of custom css file, please refer section CSS file example>,
           secureMode: <when this value === false, iframe sdk will load chatroom page with insecure http protocol> 
-        }
+        })
       }
 
       // 4. The API will call this function when the chatroom is ready.
