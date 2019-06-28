@@ -372,9 +372,10 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
                 aggregated_data_add: (msg) => {},
                 raw_data_add: (msg) => {},
                 ...
-              },
+              }
+            })
           })
-        }
+      }
     </script>
   </body>
 </html>
