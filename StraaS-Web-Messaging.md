@@ -34,7 +34,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
         chatroom = new StraaSChatroom.Chatroom('chatroom', {
           accountId: <account_id provided from StraaS>,
           showOnlineUserThreshold: <threshold to determine if show online user number>,
-          showMessageSource: <bool, to determine if show message source>,
+          showMessageSource: <bool, to show message source icon or not>,
           chatroomName: <chatroomName provided by StraaS>,
           memberToken: <member jwt by StraaS CMS of your memeber, use null for guest>,
           straasSupport: <bool, to decide whether enable straas log support>,
@@ -64,6 +64,10 @@ The API fires events to notify your application of changes to the chatroom. As n
 
 * `onReady`
 This event fires when chatrooms sdk is loaded and the user is connected to the pre assigned room.
+
+#### Message Source Icon
+If the flag `showMessageSource` is set with true, clients send messages from our mobile sdk would have a mobile icon on UI.  
+Mobile web clients(e.g. use iframe-sdk on mobile chrome) are not regarded as mobile clients, whose messages won't have the mobile icon.
 
 #### How to Customize Your Chatroom in Iframe SDK
 To customize your own look and feel in our iframe sdk, you need provide your own css file url to sdk when initialization. The config is called `styleCSS`. 
