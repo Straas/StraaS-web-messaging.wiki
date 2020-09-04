@@ -1,4 +1,4 @@
-<img src="https://event.livehouse.in/straas.io/admintool/images/logo.svg" width="300">
+<img src="https://straas.io/images/Straas-logo.png" height="100">
 
 ## This wiki is your guide to use StraaS Web Messaging SDK.
 
