@@ -23,7 +23,7 @@ The sample HTML page below creates an iframe embedded chatroom into your webpage
       // 2. This code loads the iframe chatroom API code asynchronously.
       var tag = document.createElement('script');
 
-      tag.src = "https://mgk.straas.net/sdk/1.7.1/iframe-sdk.js";
+      tag.src = "https://mgk.straas.net/sdk/1.7.3/iframe-sdk.js";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
@@ -352,7 +352,7 @@ The sample HTML page below creates an MessageManager SDK into your webpage.
       // 1. This code loads the MessageManager SDK code asynchronously.
       var tag = document.createElement('script');
 
-      tag.src = "https://mgk.straas.net/sdk/1.7.1/message-sdk.js";
+      tag.src = "https://mgk.straas.net/sdk/1.7.3/message-sdk.js";
       var firstScriptTag = document.getElementsByTagName('script')[0];
       firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
       
