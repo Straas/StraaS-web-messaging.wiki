@@ -70,7 +70,7 @@ If the flag `showMessageSource` is set with true, clients send messages from our
 Mobile web clients(e.g. use iframe-sdk on mobile chrome) are not regarded as mobile clients, whose messages won't have the mobile icon.
 
 #### Custom Domain
-We provide three parameters to make custom domain work. They are customSocketServerHost, customRestServerHost and customSdkHost. Please contact us to get more details if you need this function.
+We provide three parameters to make custom domain work. They are `customSocketServerHost`, `customRestServerHost` and `customSdkHost`. Please contact us to get more details if you need this function.
 
 #### How to Customize Your Chatroom in Iframe SDK
 To customize your own look and feel in our iframe sdk, you need provide your own css file url to sdk when initialization. The config is called `styleCSS`. 
